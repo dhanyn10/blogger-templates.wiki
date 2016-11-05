@@ -1,0 +1,1 @@
+**blogger templates** adalah tempat untuk menyimpan berkas xml untuk desain template. Mencoba memanfaatkan CSS Framework atau Javascript Library yang ada untuk mempermudah proses development dan agar tampilan menjadi menarik. Dengan menggunakan framework, diharapkan proses development dan mungkin contribution bisa lebih terarah karena memiliki standar.
